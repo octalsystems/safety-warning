@@ -7,4 +7,4 @@ All official [OS] plugins and mods will exist open source on this organizational
 Please report any and all safety concerns to the respective plugin repo. Observe the safety warning in each repo's `README.md`.
 
 > [!NOTE]
-> Plugins have the ability to potentially harm your system, damage, corrupt, or delete data outside the game or even install secondary software. Never install plugins without trusting the underlying source or author.
+> Plugins have the ability to potentially harm your system, damage, corrupt, or delete data outside the game or even install secondary software. Never install plugins without trusting the underlying source and author.
